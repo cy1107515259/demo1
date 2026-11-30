@@ -1,0 +1,12 @@
+# JetBrains IDE 本机配置（私人状态，不进版本库）
+.idea/
+
+# Python 缓存与构建产物
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# 虚拟环境（本项目使用 conda 环境，不建 venv，保险起见排除）
+.venv/
+venv/
